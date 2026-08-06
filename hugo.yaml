@@ -1,5 +1,5 @@
 baseURL: "https://dandandd7.github.io/"
-languageCode: "zh-cn"
+locale: "zh-cn"
 title: "dandandd7 的技术博客"
 theme: "minimal"
 enableGitInfo: true
