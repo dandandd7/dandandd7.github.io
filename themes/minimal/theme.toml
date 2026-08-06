@@ -1,0 +1,4 @@
+name = "minimal"
+license = "MIT"
+min_version = "0.110.0"
+description = "Minimal self-contained theme for dandandd7.github.io"

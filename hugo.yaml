@@ -1,0 +1,20 @@
+baseURL: "https://dandandd7.github.io/"
+languageCode: "zh-cn"
+title: "dandandd7 的技术博客"
+theme: "minimal"
+enableGitInfo: true
+summaryLength: 80
+
+params:
+  author: "dandandd7"
+  description: "技术专栏，记录 AI、工程与投资的思考"
+
+markup:
+  goldmark:
+    renderer:
+      unsafe: true
+
+outputs:
+  home: ["HTML"]
+  section: ["HTML"]
+  page: ["HTML"]
