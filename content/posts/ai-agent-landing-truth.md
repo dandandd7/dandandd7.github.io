@@ -88,3 +88,16 @@ Sergey 那篇的副标题是"少一点能力，多一点可靠性"。`simonw` �
 这三帖横跨半年，共识却惊人稳定：**企业里九成依然会稳妥地留在工作流一侧，Agent 只在容错得起的边界上试探**；模型的能力每年翻几倍，但让它"持续稳定地执行完一件容错率极低的事"，依然是用钞能力换来的稀罕物。`th0ma5` 那句"这是我看过最苍白的 Ask HN"，到今天依然成立：真正的产出不在聚光灯下的 keynote，而在每个"能回滚、能审计、预算算得清"的安静角落。
 
 给你的最后一句可落地的话：**先把它当工作流做，验证有稳定价值，再决定要不要"放 Agent 出去"。** 顺序反了，钱就烧在认知差上了。
+
+---
+
+## 参考来源
+
+文中观点与用户发言均摘引自以下 3 个 Hacker News 讨论帖，可点击查看原始讨论：
+
+1. [AI agents: Less capability, more reliability, please](https://news.ycombinator.com/item?id=43535653)
+2. [Building Effective AI Agents](https://news.ycombinator.com/item?id=44301809)
+3. [Ask HN: Are there any real examples of AI agents doing work?](https://news.ycombinator.com/item?id=42629498)
+
+> 数据声明：文中所有引述与观点均来自上述三帖的真实讨论内容（用户 `chevman`、`th0ma5`、`fhd2`、`koakuma-chan`、`i_love_retros`、`jsemrau` 等），无编造。
+
