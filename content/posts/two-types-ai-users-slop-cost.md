@@ -64,3 +64,23 @@ Christopher Penn 说得一句很清醒：*"如果想让创作者赢得用户，�
 普通用户要 slop 的快与便宜，并被动承担质量降级；专业用户要质量与可信，并主动承担了系统被 slop 拖累的代价。这两者的效率鸿沟，本质是**"生产成本塌缩"没有同步发生在"验证成本"上**——我们把生产垃圾变得几乎免费，却让核实垃圾的人付出了更昂贵的时间。
 
 这不是一场道德战争，而是一次**成本结构的错配**。解开它不需要禁止 AI，只需要让"可信"重新获得价格。当内容凭据从 Pixel 手机走进每一个创作者的工具链，当平台把排序逻辑从"点击率"调向"来源信号"——内容生态才有机会从"廉价生产"重新回到"可信价值"。到那天，维护者翻邮箱花费的时间，或许才真正物有所值。
+
+---
+
+## 参考来源
+
+文中数据、引述与案例均来自以下一手来源，可点击查看原文：
+
+1. [AI Slop and the Information Ecosystem（哥伦比亚大学 SIPA 全球政治研究所，2026-06）](https://igp.sipa.columbia.edu/sites/igp/files/2026-06/AI%20Slop%20and%20the%20Information%20Ecosystem_IGP%20Report.pdf)
+2. [The Economics of AI Slop（Rachel So）](https://project-rachel.4open.science/Rachel.So.The.Economics.of.AI.Slop.How.Cost-per-Paper.Alters.the.Academic.Publishing.Ecosystem.pdf)
+3. [Gartner 调查：49% 美国消费者认为 GenAI 使内容质量变差（2026-06-09）](https://www.gartner.com/en/newsroom/press-releases/2026-06-09-gartner-survey-finds-49-of-u-s-consumers-say-genai-has-made-content-quality-worse)
+4. [What is AI slop? A technologist explains（The Conversation）](https://theconversation.com/what-is-ai-slop-a-technologist-explains-this-new-and-largely-unwelcome-form-of-online-content-256554)
+5. [Why People Choose AI Slop and What It Means for Human Creators（Christopher Penn，2025-12）](https://www.christopherspenn.com/2025/12/why-people-choose-ai-slop-and-what-it-means-for-human-creators/)
+6. [AI slop、LinkedIn 与平台治理（NBC News）](https://www.nbcnews.com/tech/tech-news/ai-slop-linkedin-snap-efforts-rein-in-technology-rcna590817)
+7. [Seeing Real Value in AI Depends on Being Able to Verify Its Outputs（MIT Sloan）](https://mitsloan.mit.edu/ideas-made-to-matter/seeing-real-value-ai-depends-being-able-to-verify-its-outputs)
+8. [AI Slop and the Software Commons（arXiv，公地悲剧论述）](https://arxiv.org/html/2604.16754v1)
+9. [AI Debt（arXiv，验证税论述）](https://arxiv.org/html/2606.12285v1)
+10. [C2PA 内容来源与真实性联盟](https://c2pa.org/)
+11. [The State of Content Authenticity in 2026（Content Authenticity Initiative）](https://contentauthenticity.org/blog/the-state-of-content-authenticity-in-2026)
+
+> 数据声明：文中所有数据、比例、企业动态与引述（Gartner 49%/57%/17%/16%、YouTube 频道占比、curl 关闭 HackerOne、C2PA 落地、CAI 6000 成员、Pixel 10 与索尼等）均取自上述真实来源，未编造。
